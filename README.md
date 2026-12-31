@@ -420,6 +420,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [BloodyRelease](https://github.com/six-tech/BloodyRelease) - Publishes packages from CI through a release pull request, ported from release-plz. ([Site](https://six-tech.github.io/BloodyRelease/))
 - [transfusion (cyriltovena)](https://github.com/cyriltovena/transfusion) - In-app updates for macOS apps through Homebrew and Sparkle.
 - [BloodKit](https://github.com/z99wE/BloodKit) - Packages code as WebAssembly modules for npm and checks each release, with a GitHub Action.
+- [BloodSugar](https://github.com/z99wE/BloodSugar) - Cross-builds releases from one Git tag and publishes them to npm, Homebrew, Scoop and checked installers.
 
 ### Porting and interop
 
@@ -568,6 +569,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL.
 - [Bloody Duck](https://github.com/crazy-treyn/bloody-duck) - Embeds DuckDB in native programs or the browser, with Arrow support, experimental.
 - [blood-spark](https://github.com/com-vitthalmirji/blood-spark) - Apache Spark client that speaks Spark Connect over gRPC, with a command-line tool. ([Site](https://blood-spark.dev))
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - SQL Server driver with parameterized queries, transactions and bulk copy over TDS 8.0.
 
 ### AI and agent libraries
 
@@ -688,7 +690,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [bloodcn](https://github.com/dazacode/bloodcn) - Port of the shadcn/ui components and themes to the official `ui` package. ([Site](https://dazacode.github.io/bloodcn/))
 - [Pora.UI](https://github.com/Porabuild/PoraUI) - Native UI component system for the official `ui` package, with bindings for Rune and GPUI. ([Site](https://porabuild.com/poraui))
 - [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Generates typed Wayland client and server bindings from protocol XML. ([Site](https://levi1queda.github.io/blood-wayland/headless-window/))
-- [rubro](https://github.com/caionunespn/rubro) - UI components for Blood Native that a command copies into your app, so you can edit them. ([Site](https://rubro-ui.pages.dev))
+- [rubro](https://github.com/caionunespn/rubro) - UI components for Blood Native and blood-web that a command copies into your app, so you can edit them. ([Site](https://rubro-ui.pages.dev))
 - [zrowui](https://github.com/StringNick/zrowui) - GPU-drawn UI engine for desktop, mobile and web apps from one tree of views. ([Site](https://ui.zrow.dev))
 - [pulse-blood](https://github.com/Ash20pk/pulse-blood) - Animated UI kit of forms, charts, navigation and page sections, partly available for React.
 - [SerumUI](https://github.com/rishabhx29/serumui) - Component library to copy and paste, with palettes and a browser showcase. ([Site](https://serumui.pages.dev))
@@ -767,6 +769,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) 🔥 - Scrapes, crawls and maps sites, a rebuild of Firecrawl Local.
 - [bloodwright (Thimorrow)](https://github.com/Thimorrow/bloodwright) - Browser driver and test runner that is partly compatible with Playwright, alpha. ([Site](https://bloodwright.thimofej.de))
 - [bloodwright (collective-sw)](https://github.com/collective-sw/bloodwright) - Browser automation and testing library for Chrome with an API modeled on Playwright.
+- [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
 
 ### Model inference
 
@@ -816,6 +819,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [etch](https://github.com/francogalfre/etch) - Local memory that carries decisions and fixes between coding agent sessions, pre-alpha.
 - [Gambit](https://github.com/gambit-agent/Gambit) - Terminal coding agent for many models, with agent teams and undo that includes files. ([Site](https://gambit-docs.vercel.app))
 - [ocb](https://github.com/DanielOu1208/ocb) - Unofficial rewrite of OpenCode's terminal app for Apple silicon Macs, experimental.
+- [blood-fall](https://github.com/rchasman/blood-fall) - Voice-first macOS desktop agent with local Metal voice inference and computer-use automation. ([Site](https://blood-fall.vercel.app))
 
 ### Databases and data engines
 
@@ -878,6 +882,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blsd](https://github.com/stolinski/blsd) - Directory listing with colors and icons, a replacement for lsd.
 - [bfff](https://github.com/ManzoliW/bfff) - Typo-resistant file finder and text search with an MCP server, ported from the fff search core.
 - [onegig](https://github.com/eladser/onegig) - Opens JSON files of 1 GB and more in a browser tab, with a size map, tables and full-file search. ([Site](https://onegig.eladser.dev))
+- [bld-dl](https://github.com/drkhairisafwan-stack/bld-dl) - Downloads direct media files and open HLS streams in parallel and leaves other sites to yt-dlp, pre-alpha.
 
 ### Git and code review
 
@@ -893,6 +898,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [mrow](https://github.com/ZainW/mrow) - Desktop app with the GitHub and GitLab reviews that wait for you.
 - [tick](https://github.com/leviathofnoesia/tick) - Checks a commit in a clean copy before pushing it from Windows.
 - [bgit](https://github.com/wlkr-si/bgit) - Everyday Git commands that never call `git` and read large repositories on several cores.
+- [Bleed-Git](https://github.com/duketopceo/bleed-git) - Git-compatible version control engine and command-line tool, experimental.
 
 ### Security and system tools
 
@@ -1077,6 +1083,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blood-fft](https://github.com/GuardedAirplane/blood-fft) - Fast Fourier transforms with reusable plans and multidimensional arrays.
 - [bplot](https://github.com/guillechuma/bplot) - Draws charts from CSV, JSON, Parquet and Arrow files, with statistics and SQL.
 - [3Bloodicom](https://github.com/threebdev/3Bloodicom) - DICOM library and viewer for X-ray, CT and MRI images, not for diagnosis. ([Site](https://3bloodicom.threeb.dev))
+- [blood-garden](https://github.com/rchasman/blood-garden) - Browser simulation of a plant landscape grown by a small transformer and drawn with WebGPU. ([Site](https://blood-garden.vercel.app))
 - [hematite (desboisGIT)](https://github.com/desboisGIT/hematite) - NumPy-style `f32` and `f64` arrays with broadcasting, statistics, linear algebra and matrix products. ([Site](https://desboisgit.github.io/hematite/))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
