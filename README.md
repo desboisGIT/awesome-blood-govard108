@@ -1077,7 +1077,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blood-fft](https://github.com/GuardedAirplane/blood-fft) - Fast Fourier transforms with reusable plans and multidimensional arrays.
 - [bplot](https://github.com/guillechuma/bplot) - Draws charts from CSV, JSON, Parquet and Arrow files, with statistics and SQL.
 - [3Bloodicom](https://github.com/threebdev/3Bloodicom) - DICOM library and viewer for X-ray, CT and MRI images, not for diagnosis. ([Site](https://3bloodicom.threeb.dev))
-- [hematite](https://github.com/desboisGIT/hematite) - NumPy-style `f32` and `f64` arrays with broadcasting, statistics, linear algebra and matrix products. ([Site](https://desboisgit.github.io/hematite/))
+- [hematite (desboisGIT)](https://github.com/desboisGIT/hematite) - NumPy-style `f32` and `f64` arrays with broadcasting, statistics, linear algebra and matrix products. ([Site](https://desboisgit.github.io/hematite/))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
